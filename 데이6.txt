@@ -1,0 +1,6 @@
+docker를 사용해서 nginx를 설치해줘
+
+
+C:\Users\user\workspaces\day2a 경로의 파일을 배포해줘
+
+"C:\Users\user\workspaces\day2\recycling-company-landing.html" 경로의 파일을 nginx에 배포해 주세요
